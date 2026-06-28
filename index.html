@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- 浏览器标签上显示的标题,改成你自己的 -->
+  <title>Yuming · 个人主页</title>
+  <style>
+    /* ===== 全局 ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent2: #818cf8;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+
+    /* ===== 顶部 Hero ===== */
+    header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #312e81 100%);
+      padding: 90px 0 70px;
+      text-align: center;
+    }
+    .avatar {
+      width: 110px; height: 110px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      margin: 0 auto 24px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 44px; font-weight: 700; color: #fff;
+    }
+    header h1 { font-size: 38px; margin-bottom: 10px; }
+    header p { color: #c7d2fe; font-size: 18px; }
+
+    /* ===== 区块 ===== */
+    section { padding: 50px 0; border-bottom: 1px solid #1e293b; }
+    section h2 { font-size: 24px; margin-bottom: 18px; color: var(--accent); }
+
+    /* ===== 技能标签 ===== */
+    .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+    .tag {
+      background: var(--card); padding: 7px 16px; border-radius: 999px;
+      font-size: 14px; color: var(--text);
+    }
+
+    /* ===== 项目卡片 ===== */
+    .cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card {
+      background: var(--card); padding: 22px; border-radius: 14px;
+      transition: transform .15s ease;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .card h3 { margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 15px; margin-bottom: 10px; }
+    .card a { color: var(--accent); text-decoration: none; font-size: 14px; }
+
+    /* ===== 联系方式 ===== */
+    .links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .links a {
+      color: var(--text); text-decoration: none; background: var(--card);
+      padding: 10px 18px; border-radius: 10px; transition: background .15s;
+    }
+    .links a:hover { background: #334155; }
+
+    footer { text-align: center; padding: 30px 0; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <!-- ============ 顶部:头像 + 名字 + 一句话简介 ============ -->
+  <header>
+    <div class="container">
+      <div class="avatar">Y</div> <!-- 名字首字母,可改 -->
+      <h1>Yuming</h1> <!-- ← 改成你的名字 -->
+      <p>开发者 · 终身学习者</p> <!-- ← 一句话介绍自己 -->
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ============ 关于我 ============ -->
+    <section>
+      <h2>关于我</h2>
+      <p>
+        你好!我是 Yuming。这是我用 HTML 做的第一个个人主页,正在学习编程和开源。
+        把想说的话写在这里 —— 你是谁、在做什么、对什么感兴趣。
+      </p>
+    </section>
+
+    <!-- ============ 技能 ============ -->
+    <section>
+      <h2>技能</h2>
+      <div class="tags">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">Git</span>
+        <span class="tag">学习中…</span>
+      </div>
+    </section>
+
+    <!-- ============ 项目 ============ -->
+    <section>
+      <h2>我的项目</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>个人主页</h3>
+          <p>就是你现在看到的这个页面,用纯 HTML / CSS 写成。</p>
+          <a href="https://github.com/Yumin89/Yumin89.github.io" target="_blank">查看源码 →</a>
+        </div>
+        <div class="card">
+          <h3>下一个项目</h3>
+          <p>这里留给你接下来要做的东西,做好了就加进来。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 联系 ============ -->
+    <section>
+      <h2>联系我</h2>
+      <div class="links">
+        <a href="https://github.com/Yumin89" target="_blank">GitHub</a>
+        <a href="mailto:yuming8799@gmail.com">Email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Yuming · 用 HTML 制作
+  </footer>
+</body>
+</html>
